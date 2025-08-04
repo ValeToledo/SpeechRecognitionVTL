@@ -1,0 +1,16 @@
+1.- Install python -> https://www.python.org/
+	tab Downloads
+2.- open cmd and type -> pip install numpy
+	if doesn't work then goes to windows Search and type "Edit the system environment virables"
+	click on "Environment variables Button"
+	on the System Variables grid find variable path and select
+	click on Edit
+	then click on New
+	then Add "C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64"
+	and Add "C:\Program Files (x86)\Microsoft Visual Studio\Shared\Python39_64\Scripts"
+	then click on OK then Ok and OK  (XD)
+3.- try again open cmd and type -> pip install numpy
+4.- if Warining message appears talking about upgrade pip execute -> python.exe -m pip install --upgrade pip
+5.- if you need to do some Tests on Visual studio Code make sure that you use the correct python interpreter
+	need type Ctrl+Shift+p and type Pyhon: Select interpreter and select the correct interpreter on VS Code
+6.- Download language models for Vosk in -> https://alphacephei.com/vosk/models
